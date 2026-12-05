@@ -26,3 +26,7 @@ The Off-Board Guard (the chamber walls): Any jump outside 0 through 7 hits an in
 ## STEP 4
 
 Hop back and forth to kill the enemy as fast as possible...Geez this feels like some war strategy now! The thing is: in war, and love anything is allowed and this is war! My knight must win this war at all costs!
+
+## STEP 5
+
+Time to action, and figure out code!
