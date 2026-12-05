@@ -4,7 +4,7 @@
   if you can't become the knight, then what kind of chess game is it? a soulless one? how can we make a chess that feels alive otherwise??
 
   ## STEP 2: 
-  Who cares about rules?? why do I have to do this? I don't like when I have to do this. After thinking about it: tell you what the rules will be, just like in the original Harry Potter movies , whe you get to the enemy you cut off their head, and problem solved
+  Who cares about rules?? why do I have to do this? I don't like when I have to do this. After thinking about it: tell you what the rules will be, just like in the original Harry Potter movies , where you get to the enemy you cut off their head, and problem solved
 
   The Strike Rule: The knight leaps across valid L-shaped stone squares ([x, y] inside 0..7). The moment the knight lands on the target square, the enemy falls—the hunt ends immediately on that square, with no wasted steps past the strike.
 
@@ -23,6 +23,6 @@ The Set (the warded stones): Once a square has been claimed on a wave, it stays 
 
 The Off-Board Guard (the chamber walls): Any jump outside 0 through 7 hits an invisible wall and vanishes before it can ever be taken. I chose to go with this possibility for now.
 
-##STEP 4
+## STEP 4
 
 Hop back and forth to kill the enemy as fast as possible...Geez this feels like some war strategy now! The thing is: in war, and love anything is allowed and this is war! My knight must win this war at all costs!
