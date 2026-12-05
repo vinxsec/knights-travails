@@ -22,3 +22,7 @@ This one is even harder! The Queue (the expanding tide): Every move waits its tu
 The Set (the warded stones): Once a square has been claimed on a wave, it stays marked so the knight never wastes a leap pacing back over ground already answered.
 
 The Off-Board Guard (the chamber walls): Any jump outside 0 through 7 hits an invisible wall and vanishes before it can ever be taken. I chose to go with this possibility for now.
+
+##STEP 4
+
+Hop back and forth to kill the enemy as fast as possible...Geez this feels like some war strategy now! The thing is: in war, and love anything is allowed and this is war! My knight must win this war at all costs!
