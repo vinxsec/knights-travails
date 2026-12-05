@@ -1,0 +1,3 @@
+ STEP 1: After staring at the screen for what felt like an eternity, while counting the minutes, I decided that for step 1 I would jsut do the knight do whatever feels right to the knight... Creating freewill for the knight is important to start with.... why tie the whole knight's existence to a sole number that the knight did not even ask for? that would be unfair!
+
+  if you can't become the knight, then what kind of chess game is it? a soulless one? how can we make a chess that feels alive otherwise??
