@@ -9,7 +9,12 @@ const KNIGHT_MOVES = [
   [2, -1],
 ];
 
-function isValidSquare([x, y]) {
+function isValidSquare(square) {
+  if (!Array.isArray(square) || square.length !== 2) {
+    return false;
+  }
+
+  const [x, y] = square;
   return (
     Number.isInteger(x) &&
     Number.isInteger(y) &&
@@ -20,7 +25,7 @@ function isValidSquare([x, y]) {
   );
 }
 
-function knightMoves(start, end) {
+export function knightMoves(start, end) {
   if (!isValidSquare(start) || !isValidSquare(end)) {
     throw new RangeError("Start and end squares must be [x, y] inside 0..7.");
   }
@@ -56,6 +61,3 @@ function knightMoves(start, end) {
 
   return [];
 }
-
-knightMoves([0, 0], [1, 2]);
-knightMoves([3, 3], [4, 3]);
